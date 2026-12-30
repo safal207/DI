@@ -41,6 +41,11 @@ CASES = [
         True,
     ),
     (
+        "fixtures/invalid-capability-bad-status.json",
+        "schemas/capability.schema.json",
+        False,
+    ),
+    (
         "fixtures/valid-limitation.json",
         "schemas/limitation.schema.json",
         True,
