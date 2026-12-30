@@ -7,6 +7,7 @@ The fixtures are intentionally small. They are not a full validation suite yet. 
 | Fixture | Schema / Validator | Expected Result | Purpose |
 |---|---|---|---|
 | `fixtures/valid-capability.json` | `schemas/capability.schema.json` | pass | Demonstrates a constrained but available DI capability record for support-note drafting. |
+| `fixtures/invalid-capability-bad-status.json` | `schemas/capability.schema.json` | fail | Demonstrates rejection when capability status is outside the allowed enum. |
 | `fixtures/valid-limitation.json` | `schemas/limitation.schema.json` | pass | Demonstrates a blocking limitation caused by missing permission / unverified identity. |
 | `fixtures/valid-feasibility-check.json` | `schemas/feasibility-check.schema.json` | pass | Demonstrates a full feasibility check for AI agent support with feasible and blocked actions. |
 | `fixtures/invalid-feasibility-missing-request.json` | `schemas/feasibility-check.schema.json` | fail | Demonstrates rejection when the required `request` field is missing. |
